@@ -61,6 +61,8 @@ await storage.getItem('local:installDate');
 
 You can use `local:`, `session:`, `sync:`, or `managed:`.
 
+Whitespace after the colon is part of the key: `local: name` and `local:name` refer to different items. Use the same key when reading and writing.
+
 If you use TypeScript, you can add a type parameter to most methods to specify the expected type of the key's value:
 
 ```ts
